@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Core palette - Navy & Gold journalism theme */
+    --background: 40 20% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Deep navy primary - authority & trust */
+    --primary: 222 47% 11%;
+    --primary-foreground: 40 20% 98%;
+
+    /* Warm cream secondary */
+    --secondary: 40 30% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 40 20% 94%;
+    --muted-foreground: 222 20% 45%;
+
+    /* Gold accent - premium feel */
+    --accent: 38 92% 50%;
+    --accent-foreground: 222 47% 11%;
+
+    /* Breaking news red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 38 92% 50%;
+
+    --radius: 0.5rem;
+
+    /* Custom journalism tokens */
+    --headline: 222 47% 11%;
+    --subheadline: 222 30% 30%;
+    --byline: 222 20% 45%;
+    --category: 38 92% 45%;
+    --verified: 142 76% 36%;
+    --in-review: 38 92% 50%;
+    --opinion: 262 83% 58%;
+    --breaking: 0 84% 60%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(222 47% 11%) 0%, hsl(222 40% 20%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(38 92% 50%) 0%, hsl(45 93% 47%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(40 20% 95%) 100%);
+
+    /* Shadows */
+    --shadow-card: 0 4px 24px -4px hsl(222 47% 11% / 0.08);
+    --shadow-elevated: 0 12px 48px -12px hsl(222 47% 11% / 0.15);
+    --shadow-glow: 0 0 40px hsl(38 92% 50% / 0.2);
+
+    /* Sidebar */
+    --sidebar-background: 40 20% 98%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 222 47% 11%;
+    --sidebar-primary-foreground: 40 20% 98%;
+    --sidebar-accent: 40 30% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 40 20% 88%;
+    --sidebar-ring: 38 92% 50%;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 40 20% 98%;
+
+    --card: 222 47% 9%;
+    --card-foreground: 40 20% 98%;
+
+    --popover: 222 47% 9%;
+    --popover-foreground: 40 20% 98%;
+
+    --primary: 40 20% 98%;
+    --primary-foreground: 222 47% 11%;
+
+    --secondary: 222 40% 15%;
+    --secondary-foreground: 40 20% 98%;
+
+    --muted: 222 40% 15%;
+    --muted-foreground: 40 20% 70%;
+
+    --accent: 38 92% 50%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 40% 18%;
+    --input: 222 40% 18%;
+    --ring: 38 92% 50%;
+
+    --headline: 40 20% 98%;
+    --subheadline: 40 20% 80%;
+    --byline: 40 20% 60%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(222 47% 6%) 0%, hsl(222 40% 12%) 100%);
+
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 40 20% 98%;
+    --sidebar-primary: 38 92% 50%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 222 40% 15%;
+    --sidebar-accent-foreground: 40 20% 98%;
+    --sidebar-border: 222 40% 18%;
+    --sidebar-ring: 38 92% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    @apply text-headline;
+  }
+}
+
+@layer components {
+  .headline-xl {
+    font-family: 'Playfair Display', serif;
+    @apply text-5xl md:text-7xl font-bold leading-tight tracking-tight;
+  }
+
+  .headline-lg {
+    font-family: 'Playfair Display', serif;
+    @apply text-3xl md:text-5xl font-bold leading-tight;
+  }
+
+  .headline-md {
+    font-family: 'Playfair Display', serif;
+    @apply text-2xl md:text-3xl font-semibold leading-snug;
+  }
+
+  .headline-sm {
+    font-family: 'Playfair Display', serif;
+    @apply text-xl md:text-2xl font-semibold leading-snug;
+  }
+
+  .byline {
+    @apply text-sm text-byline uppercase tracking-wider font-medium;
+  }
+
+  .category-label {
+    @apply text-xs font-semibold uppercase tracking-widest text-category;
+  }
+
+  .article-body {
+    @apply text-lg leading-relaxed text-subheadline;
+  }
+
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-lg border border-border/50;
+    box-shadow: var(--shadow-card);
+  }
+
+  .elevated-card {
+    @apply bg-card border border-border;
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .accent-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-gold {
+    background: var(--gradient-gold);
+  }
+
+  .status-verified {
+    @apply bg-verified/10 text-verified border-verified/30;
+  }
+
+  .status-review {
+    @apply bg-in-review/10 text-in-review border-in-review/30;
+  }
+
+  .status-opinion {
+    @apply bg-opinion/10 text-opinion border-opinion/30;
+  }
+
+  .status-breaking {
+    @apply bg-breaking/10 text-breaking border-breaking/30;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+}
