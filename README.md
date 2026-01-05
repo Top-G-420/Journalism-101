@@ -1,73 +1,128 @@
-# Welcome to your Lovable project
+**Journalism-101** is a modern, secure, and professional journalism publishing platform built to empower journalists, editors, and newsrooms. It provides a credible space to write, collaborate, publish, and monetize high-quality journalism while upholding editorial integrity, transparency, and trust.
 
-## Project info
+The platform is designed for independent reporters as well as full newsroom teams, combining modern web technologies with journalism-first workflows.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 🚀 Vision
 
-There are several ways of editing your application.
+Journalism-101 aims to:
+- Protect and strengthen credible journalism
+- Give reporters modern, distraction-free writing tools
+- Enable secure collaboration between journalists and editors
+- Promote transparency, fact-checking, and editorial accountability
+- Help journalists sustainably monetize their work
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🧱 Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+### Frontend
+- **React** (with **TypeScript**)
+- **Vercel** for deployment and performance
+- Responsive, mobile-first UI
+- SEO-optimized pages for discoverability
 
-**Use your preferred IDE**
+### Backend
+- **Supabase**
+  - PostgreSQL database
+  - Authentication & authorization
+  - Row-Level Security (RLS)
+  - File storage for images, audio, and video
+- Role-based access control (Journalist, Editor, Admin)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## ✍️ Core Features
 
-Follow these steps:
+### Journalism-First Story Editor
+- Clean, distraction-free writing experience
+- Rich text support
+- Media embedding (images, video, audio)
+- Embedded social media posts
+- Auto-save while writing
+- Full version history with restore support
+- Draft previews and scheduled publishing
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### 🗂 Content Organization
+- Beats (Politics, Technology, Sports, Business, Culture, etc.)
+- Tags, locations, and topics
+- Professional author profiles:
+  - Biography & credentials
+  - Published work
+  - Social media links
+  - Contact information
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+### ✅ Trust, Transparency & Credibility
+- Fact-check status on every story:
+  - **Verified**
+  - **In Review**
+  - **Opinion**
+- Inline citations and source attribution
+- Support for anonymous sources
+- Public correction and update history
+- Visible timestamps and edit notes
+- Editorial standards & ethics page
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### 🤝 Collaboration & Newsroom Workflow
+- Story pitching system
+- Editor review (approve / reject pitches)
+- Assignment tracking with deadlines and priorities
+- Internal comments on drafts (not public)
+- Clear workflow status:
+  - Pitch → Draft → Review → Scheduled → Published
+- Role-based permissions for all actions
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### 🔍 Discovery & Reach
+- Homepage featuring:
+  - Breaking news
+  - Trending stories
+  - Investigative reporting
+  - Local coverage
+- Advanced search & filtering:
+  - Topic
+  - Location
+  - Author
+  - Date
+- Topic-based newsletters
+- Optimized social sharing previews
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+### 🔐 Security & Legal Protection
+- Secure authentication with optional 2FA
+- Private drafts locked until publication
+- Clear distinction between reporting and opinion
+- Legal disclaimers and policy pages
+- Optional encrypted anonymous tip submissions
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+### 💰 Monetization
+- Subscriptions
+- One-time article payments
+- Donations
+- Soft & hard paywalls
+- **M-Pesa** payment integration
+- Transparent revenue dashboard for journalists
+- Revenue split tracking
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### 📊 Analytics & Insights
+- Article-level metrics:
+  - Views
+  - Reads
+  - Time on page
+  - Shares & engagement
+- Personal analytics dashboard
+- Audience growth trends
+- Top-performing content insights
